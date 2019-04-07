@@ -1,1 +1,2 @@
-# Welcome to the BookShopTMD wiki!
+# BookShop App
+Курс по командной разработке. МГТУ им Н.Э.Баумана
