@@ -12,3 +12,7 @@
 * Напреев Сергей [@ssergius](https://github.com/ssergius)
 * Пак Александр [@Oddush](https://github.com/Oddush)
 * Кульнев Олег [@Linonse](https://github.com/Linonse)
+
+## Техническое решение
+* Фронтенд стек: html, css, js
+* Бэкенд стек: python, django
