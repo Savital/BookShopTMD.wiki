@@ -14,16 +14,16 @@ Django - это фреймворк для создания веб-приложе
 
 ## ER-диаграмма
 
-![er](2.jpg)
+![ER](https://github.com/Savital/BookShopTMD/blob/master/wiki-source/er.jpg)
 
-## USE-case диаграмма
+## USE-case диаграммы
 
-![1a](use1.jpg)
+![USE1](https://github.com/Savital/BookShopTMD/blob/master/wiki-source/1a.jpg)
 
-![1b](use2.jpg)
+![USE2](https://github.com/Savital/BookShopTMD/blob/master/wiki-source/1b.jpg)
 
-![1c](use3.jpg)
+![USE3](https://github.com/Savital/BookShopTMD/blob/master/wiki-source/1c.jpg)
 
-![3a](use4.jpg)
+![USE4](https://github.com/Savital/BookShopTMD/blob/master/wiki-source/3a.jpg)
 
-![3b](use5.jpg)
+![USE5](https://github.com/Savital/BookShopTMD/blob/master/wiki-source/3b.jpg)
