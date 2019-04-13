@@ -12,7 +12,7 @@ Django - это фреймворк для создания веб-приложе
 
 ## ER-диаграмма
 
-![ER](https://github.com/Savital/BookShopTMD/blob/master/wiki-source/er.jpg)
+![ER](https://github.com/Savital/BookShopTMD/blob/master/wiki-source/ER-models.jpg)
 
 ## USE-case диаграммы
 
