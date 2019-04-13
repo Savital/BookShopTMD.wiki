@@ -5,10 +5,10 @@
 Интернет-магазины востребованы на рынке. В связи с популярностью интернета каждый магазин создает собственные сайты, с возможностью предоставить информацию о доступных для покупки товаров, сделать заказ, формами обратной связи и так далее.
 
 # Состав команды
-* Савостьянов Виталий [@Savital](https://github.com/Savital)
-* Напреев Сергей [@ssergius](https://github.com/ssergius)
-* Пак Александр [@Oddush](https://github.com/Oddush)
-* Кульнев Олег [@Linonse](https://github.com/Linonse)
+* Савостьянов Виталий [@Savital](https://github.com/Savital) ИУ7-83
+* Напреев Сергей [@ssergius](https://github.com/ssergius) ИУ7-83
+* Пак Александр [@Oddush](https://github.com/Oddush) ИУ7-85
+* Кульнев Олег [@Linonse](https://github.com/Linonse) ИУ7-83
 
 # Техническое решение
 * Фронтенд стек: html, css, js
