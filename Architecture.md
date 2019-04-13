@@ -16,12 +16,22 @@ Django - это фреймворк для создания веб-приложе
 
 ## USE-case диаграммы
 
+Диаграмма прецедентов для администратора
+
 ![USE1](https://github.com/Savital/BookShopTMD/blob/master/wiki-source/1a.jpg)
+
+Диаграмма прецедентов для пользователя
 
 ![USE2](https://github.com/Savital/BookShopTMD/blob/master/wiki-source/1b.jpg)
 
+Диаграмма прецедентов менеджер-сотрудники
+
 ![USE3](https://github.com/Savital/BookShopTMD/blob/master/wiki-source/1c.jpg)
 
+Диаграмма последовательности для просмотра списка сотрудников
+
 ![USE4](https://github.com/Savital/BookShopTMD/blob/master/wiki-source/3a.jpg)
+
+Диаграмма кооперации - отражает организацию объектов, принимающих участие в передаче определенного сообщения.
 
 ![USE5](https://github.com/Savital/BookShopTMD/blob/master/wiki-source/3b.jpg)
