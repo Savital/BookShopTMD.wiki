@@ -22,26 +22,26 @@
 
 ## Запросы
 ### 1. Регистрация: http://127.0.0.1:8000/register/
-Параметры: name, email, password
-Метод: POST
+* Параметры: name, email, password
+* Метод: POST
 ### 2. Аутентификация: http://127.0.0.1:8000/login/
-Параметры: name/email, password
-Метод: POST
+* Параметры: name/email, password
+* Метод: POST
 ### 3. Получение информации о контакте: http://127.0.0.1:8000/contact/
-Параметры: name, email
-Метод: GET
+* Параметры: name, email
+* Метод: GET
 ### 4. Написание отзывов пользователями: http://127.0.0.1:8000/contact/submit
-Параметры: email, subject, message
-Метод: POST
+* Параметры: email, subject, message
+* Метод: POST
 ### 5. Получение информации о продуктах: http://127.0.0.1:8000/product/?select=all
 * Параметры: ID, price, name
 * Метод: GET
 ### 6. Получение списка о продуктах отсортированных от меньшей цены к большей:http://127.0.0.1:8000/product/?select=min
-Параметры: min
-Метод: POST
+* Параметры: min
+* Метод: POST
 ### 7. Получение списка о продуктах отсортированных от большей цены к меньшей: http://127.0.0.1:8000/product/?select=max
-Параметры: max
-Метод: POST
+* Параметры: max
+* Метод: POST
 ### 8. Поиск продуктов: http://127.0.0.1:8000/search?search=on
-Параметры: search
-Метод: GET
+* Параметры: search
+* Метод: GET
